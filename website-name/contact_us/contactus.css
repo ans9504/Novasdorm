@@ -1,0 +1,83 @@
+body 
+{
+background-color: white;
+margin: 0;
+padding: 0;
+}
+
+p 
+{
+
+font-size: 110%;
+font-family:sans-serif;
+color: black;
+}
+
+.buttons {
+
+width: 1px;
+height: auto;
+transform: translate(0px, 0px); 
+}
+
+#buttons1 {
+width: 300px;
+height: auto;
+transform: translate(0px, 0px); 
+
+}
+#buttons2 {
+width: 300px;
+height: auto;
+transform: translate(350px, -70px); 
+
+}
+#buttons3 {
+width: 300px;
+height: auto;
+transform: translate(700px, -135px); 
+
+}
+#buttons4 {
+width: 300px;
+height: auto;
+transform: translate(1050px, -200px); 
+
+}
+
+
+.novawing_logo {
+margin-right: 50px;
+margin-top: 0px;
+transform: translate(1300px, 15px); 
+
+
+}
+#logo {
+    margin-right: 50px;
+margin-top: 0px;
+transform: translate(100px, 15px); 
+width: 200px;
+  height: auto;
+}
+
+#getintouch{
+width: 800px;
+height: auto;
+transform: translate(0px, -130px); 
+}
+
+#contactus{
+
+width: 500px;
+height: auto;
+transform: translate(0px, 50px); 
+
+}
+
+#table {
+
+    width: 800px;
+height: auto;
+transform: translate(500px, -100px); 
+}
